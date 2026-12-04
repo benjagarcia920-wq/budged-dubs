@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Budged dubs</string>
+    <string name="widget_quick_add_label">Budged dubs · Registro rápido</string>
+    <string name="widget_quick_add_desc">Agrega gastos o ingresos al instante y ve cuánto es seguro gastar hoy.</string>
+    <string name="widget_dashboard_label">Budged dubs · Gráficas y resumen</string>
+    <string name="widget_dashboard_desc">Indicador Seguro para gastar hoy, curva proyectada de 30 días y próximo pago.</string>
+</resources>

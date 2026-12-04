@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Mineral Jade editorial backdrop -->
+    <path
+        android:fillColor="#165E4F"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Subtle diagonal warm highlight -->
+    <path
+        android:fillColor="#1E7462"
+        android:pathData="M0,0L108,0L108,58L0,88Z" />
+    <!-- Fine ledger frame ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,18h72v72h-72z"
+        android:strokeWidth="0.9"
+        android:strokeColor="#28F7F4EE" />
+</vector>
